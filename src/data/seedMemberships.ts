@@ -1,4 +1,4 @@
-import {ProjectMembership} from "../domain/interfaces/projectmembership"
+import type {ProjectMembership} from "../domain/interfaces/projectmembership.interface"
 
 export const memberships: ProjectMembership[] = [
     { id: '111', projectId: "11", userId: "1", role: 'manager'},

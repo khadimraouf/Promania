@@ -1,0 +1,4 @@
+SO Basically the index.html is the entry point from the client POV our vite server serves this HTML file to them, this HTML file 
+has a globale <dev> where we our web app get contained in with the id=app; then our main.ts gets imported from the index.html 
+file as JS, in main.ts our App;vue gets imported as JS aswell which will be mounted into the originall index.html file 
+in the globale <dev id=app>; from then on Vue uodates the page reactivally

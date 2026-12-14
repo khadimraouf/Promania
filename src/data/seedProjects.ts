@@ -1,4 +1,4 @@
-import {Project} from "../domain/interfaces/project"
+import type {Project} from "../domain/interfaces/project.interface"
 
 export const projects: Project[] = [
     { id: '11', name: "proOne", description: "PROJECT_1", createdAt: "12:01"},

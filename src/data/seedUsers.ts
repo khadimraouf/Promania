@@ -1,4 +1,4 @@
-import {User} from "../domain/interfaces/user"
+import type {User} from "../domain/interfaces/user.interface"
 
 export const users: User[] = [
     { id: '1', name: "userOne", email: "userOne@gmail.com", avatarColor: "red"},

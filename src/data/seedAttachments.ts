@@ -1,10 +1,10 @@
-import {Attachment} from "../domain/interfaces/attachment"
+import type {Attachment} from "../domain/interfaces/attachment.interface"
 
 export const attachments: Attachment[] = [
     {
         id: 'a1', taskId: 't1',
         name: 'repo-structure.png', mimeType: 'image/png', size: 15360,
-        dataUrl: 'data:image/png;base64,iVBORw0KGgo=', // fake placeholder
+        dataUrl: 'data:image/png;base64,iVBORw0KGgo=', 
         uploadedBy: '2', uploadedAt: '2026-12-12T13:15:00.000Z',
     },
     {
