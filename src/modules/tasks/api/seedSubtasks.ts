@@ -1,4 +1,4 @@
-import type {Subtask} from "../domain/interfaces/subtask.interface"
+import type {Subtask} from "../types/subtask.interface"
 
 export const subtasks: Subtask[] = [
     

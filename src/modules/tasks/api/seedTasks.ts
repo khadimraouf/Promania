@@ -3,7 +3,7 @@ import type {Task} from "../domain/interfaces/task.interface"
 export const tasks: Task[] = [
 
     {
-        id: 't1', projectId: '11',
+        id: 1, projectId: '11',
         title: 'Set up repo',
         description: 'Create the repository and base config',
         status: 'done', priority: 'high',
@@ -12,7 +12,7 @@ export const tasks: Task[] = [
         dueDate: '2026-12-15T00:00:00.000Z',
     },
     {
-        id: 't2', projectId: '11',
+        id: 2, projectId: '11',
         title: 'Design login page',
         description: 'Mockup and implement the login screen',
         status: 'in_progress', priority: 'medium',
@@ -21,7 +21,7 @@ export const tasks: Task[] = [
         dueDate: '2026-12-20T00:00:00.000Z',
     },
     {
-        id: 't3', projectId: '11',
+        id: 3, projectId: '11',
         title: 'Implement authentication',
         description: 'JWT login, logout and token refresh',
         status: 'todo', priority: 'urgent',
@@ -30,7 +30,7 @@ export const tasks: Task[] = [
         dueDate: '2026-12-22T00:00:00.000Z',
     },
     {
-        id: 't4', projectId: '11',
+        id: 4, projectId: '11',
         title: 'Create dashboard layout',
         description: 'Sidebar, header and main content area',
         status: 'in_review', priority: 'high',
@@ -39,27 +39,27 @@ export const tasks: Task[] = [
         dueDate: '2026-12-18T00:00:00.000Z',
     },
     {
-        id: 't5', projectId: '11',
+        id: 5, projectId: '11',
         title: 'Write unit tests',
         description: 'Cover the core services with unit tests',
         status: 'todo', priority: 'low',
         assigneeId: null, createdBy: '2',
         createdAt: '2026-12-12T13:40:00.000Z',
-        dueDate: null,
+        dueDate: '2026-12-18T00:00:00.000Z',
     },
 
 
     {
-        id: 't6', projectId: '22',
+        id: 6, projectId: '22',
         title: 'Write API docs',
         description: 'Document all endpoints',
         status: 'todo', priority: 'low',
         assigneeId: null, createdBy: '3',
         createdAt: '2026-12-12T14:00:00.000Z',
-        dueDate: null,
+        dueDate: '2026-12-14T00:00:00.000Z',
     },
     {
-        id: 't7', projectId: '22',
+        id: 7, projectId: '22',
         title: 'Design database schema',
         description: 'Tables, relations and indexes',
         status: 'done', priority: 'urgent',
@@ -68,7 +68,7 @@ export const tasks: Task[] = [
         dueDate: '2026-12-14T00:00:00.000Z',
     },
     {
-        id: 't8', projectId: '22',
+        id: 8, projectId: '22',
         title: 'Set up CI pipeline',
         description: 'Run lint, tests and build on every push',
         status: 'in_progress', priority: 'high',
@@ -77,7 +77,7 @@ export const tasks: Task[] = [
         dueDate: '2026-12-19T00:00:00.000Z',
     },
     {
-        id: 't9', projectId: '22',
+        id: 9, projectId: '22',
         title: 'Implement notifications',
         description: 'Email and in-app notifications for task changes',
         status: 'todo', priority: 'medium',
@@ -86,7 +86,7 @@ export const tasks: Task[] = [
         dueDate: '2026-12-28T00:00:00.000Z',
     },
     {
-        id: 't10', projectId: '22',
+        id: 10, projectId: '22',
         title: 'Security review',
         description: 'Check auth, input validation and dependencies',
         status: 'in_review', priority: 'urgent',

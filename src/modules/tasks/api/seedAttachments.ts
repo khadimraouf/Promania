@@ -1,4 +1,4 @@
-import type {Attachment} from "../domain/interfaces/attachment.interface"
+import type {Attachment} from "../modules/tasks/types/attachment.interface"
 
 export const attachments: Attachment[] = [
     {
