@@ -1,7 +1,6 @@
-import type {Task} from "../domain/interfaces/task.interface"
+import type { Task } from "../types/task.interface";
 
 export const tasks: Task[] = [
-
     {
         id: 1, projectId: '11',
         title: 'Set up repo',
@@ -10,6 +9,11 @@ export const tasks: Task[] = [
         assigneeId: '2', createdBy: '1',
         createdAt: '2026-12-12T13:00:00.000Z',
         dueDate: '2026-12-15T00:00:00.000Z',
+        subtasks: [
+            { id: 's1', title: 'Create GitHub repo', done: true },
+            { id: 's2', title: 'Add ESLint and Prettier', done: true },
+            { id: 's3', title: 'Add README', done: true },
+        ],
     },
     {
         id: 2, projectId: '11',
@@ -19,6 +23,11 @@ export const tasks: Task[] = [
         assigneeId: '2', createdBy: '1',
         createdAt: '2026-12-12T13:10:00.000Z',
         dueDate: '2026-12-20T00:00:00.000Z',
+        subtasks: [
+            { id: 's4', title: 'Wireframe', done: true },
+            { id: 's5', title: 'Build form component', done: false },
+            { id: 's6', title: 'Add validation messages', done: false },
+        ],
     },
     {
         id: 3, projectId: '11',
@@ -28,6 +37,10 @@ export const tasks: Task[] = [
         assigneeId: '1', createdBy: '1',
         createdAt: '2026-12-12T13:20:00.000Z',
         dueDate: '2026-12-22T00:00:00.000Z',
+        subtasks: [
+            { id: 's7', title: 'Login endpoint', done: false },
+            { id: 's8', title: 'Token refresh', done: false },
+        ],
     },
     {
         id: 4, projectId: '11',
@@ -37,6 +50,11 @@ export const tasks: Task[] = [
         assigneeId: '2', createdBy: '1',
         createdAt: '2026-12-12T13:30:00.000Z',
         dueDate: '2026-12-18T00:00:00.000Z',
+        subtasks: [
+            { id: 's9', title: 'Sidebar', done: true },
+            { id: 's10', title: 'Header', done: true },
+            { id: 's11', title: 'Responsive layout', done: false },
+        ],
     },
     {
         id: 5, projectId: '11',
@@ -46,9 +64,11 @@ export const tasks: Task[] = [
         assigneeId: null, createdBy: '2',
         createdAt: '2026-12-12T13:40:00.000Z',
         dueDate: '2026-12-18T00:00:00.000Z',
+        subtasks: [
+            { id: 's12', title: 'Test user service', done: false },
+            { id: 's13', title: 'Test task service', done: false },
+        ],
     },
-
-
     {
         id: 6, projectId: '22',
         title: 'Write API docs',
@@ -57,6 +77,7 @@ export const tasks: Task[] = [
         assigneeId: null, createdBy: '3',
         createdAt: '2026-12-12T14:00:00.000Z',
         dueDate: '2026-12-14T00:00:00.000Z',
+        subtasks: [],
     },
     {
         id: 7, projectId: '22',
@@ -66,6 +87,10 @@ export const tasks: Task[] = [
         assigneeId: '4', createdBy: '3',
         createdAt: '2026-12-12T14:10:00.000Z',
         dueDate: '2026-12-14T00:00:00.000Z',
+        subtasks: [
+            { id: 's14', title: 'Draw ER diagram', done: true },
+            { id: 's15', title: 'Write migrations', done: true },
+        ],
     },
     {
         id: 8, projectId: '22',
@@ -75,6 +100,11 @@ export const tasks: Task[] = [
         assigneeId: '1', createdBy: '3',
         createdAt: '2026-12-12T14:20:00.000Z',
         dueDate: '2026-12-19T00:00:00.000Z',
+        subtasks: [
+            { id: 's16', title: 'Lint job', done: true },
+            { id: 's17', title: 'Test job', done: false },
+            { id: 's18', title: 'Build job', done: false },
+        ],
     },
     {
         id: 9, projectId: '22',
@@ -84,6 +114,10 @@ export const tasks: Task[] = [
         assigneeId: '4', createdBy: '3',
         createdAt: '2026-12-12T14:30:00.000Z',
         dueDate: '2026-12-28T00:00:00.000Z',
+        subtasks: [
+            { id: 's19', title: 'Email templates', done: false },
+            { id: 's20', title: 'In-app notification list', done: false },
+        ],
     },
     {
         id: 10, projectId: '22',
@@ -93,5 +127,9 @@ export const tasks: Task[] = [
         assigneeId: '1', createdBy: '3',
         createdAt: '2026-12-12T14:40:00.000Z',
         dueDate: '2026-12-21T00:00:00.000Z',
+        subtasks: [
+            { id: 's21', title: 'Audit dependencies', done: true },
+            { id: 's22', title: 'Review auth flow', done: false },
+        ],
     },
 ]
